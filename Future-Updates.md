@@ -5,3 +5,7 @@ Future Updates:
 * CircuitLord mentioned adding Snow Bricks. "If you are building an ice kingdom," He explains, "it would be useful to have another block at your disposal to build with."
 
 * PieCrafter suggested adding different types of coffee. This is being implemented now.
+
+* Ideas for a block that would teleport you using ender powder has been mentioned, but there has been no coding of this block so far.
+
+*Pianoman suggested adding animal rugs. At the moment there is only one rug, the squid rug. It is unknown if they have decided to continue designing animal rugs.
