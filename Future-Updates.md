@@ -1,1 +1,7 @@
-Will be updated soon.
+Welcome to the Future Updates page! This page contains mentioned or planned features that will be added to KalStuff. If you have ideas for the Mod, post them here!
+___
+Future Updates:
+
+* CircuitLord mentioned adding Snow Bricks. "If you are building an ice kingdom," He explains, "it would be useful to have another block at your disposal to build with."
+
+* PieCrafter suggested adding different types of coffee. This is being implemented now.
