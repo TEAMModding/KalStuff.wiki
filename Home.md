@@ -1,5 +1,6 @@
 Welcome to the KalStuff wiki!
 Everything you would ever want to know about the KalStuff mod will be here.
+Feel free to add anything you want to any of the pages. -CircuitLord
 
 ___
 KalStuff Wiki Pages:
