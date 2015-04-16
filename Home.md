@@ -17,7 +17,7 @@ ___
 * Snow Bricks*
 
 ___
-*Mug
-*Tea
-*Coffee
-*Ender Powder
+* Mug
+* Tea
+* Coffee
+* Ender Powder
