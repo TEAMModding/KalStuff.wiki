@@ -15,14 +15,9 @@ ___
 * Bridge Block
 * Ender Block
 * Squid Mat
-* Snow Bricks*
 
 ___
 * Mug
 * Tea
 * Coffee
-* Different Types of Coffee*
 * Ender Powder
-
-
-*= Unimplemented Blocks/Items
