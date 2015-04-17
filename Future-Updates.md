@@ -11,3 +11,5 @@ Future Updates:
 * Pianoman suggested adding animal rugs. At the moment there is only one rug, the squid rug. It is unknown if they have decided to continue designing animal rugs.
 
 * In the textures of KalStuff, there is one texture called: "Mysterious Texture". It is unknown what this is for.
+
+* Pianoman Hopes to make an ASM class transformer to change minecraft's code to make days longer.
