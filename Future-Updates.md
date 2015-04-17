@@ -12,4 +12,6 @@ Future Updates:
 
 * In the textures of KalStuff, there is one texture called: "Mysterious Texture". It is unknown what this is for.
 
-* Pianoman Hopes to make an ASM class transformer to change minecraft's code to make days longer.
+* Pianoman hopes to make an ASM class transformer to change minecraft's code to make days longer.
+
+* CircuitLord thought about adding a carrot block. "Bunnies nearby would run and eat it." he supposes. Further information about the carrot block is unknown.
