@@ -8,7 +8,6 @@ ___
 
 **Creation:**  
 KalStuff was created in February/April, 2015 by TEAM. It is still being worked on to this day.
-//Someone please add the correct date.  
 
 **Background:**  
 All the members of TEAM play on Kalman98's private catholic home-school minecraft server.  
