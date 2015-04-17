@@ -1,10 +1,18 @@
-Welcome to the TEAM Page!
+Welcome to the TEAM Page!  
 
+___
+* About
+* What does it stand for?
+* Pictures  
+
+**About:**  
 TEAM is the mod team that works on KalStuff and another undecided mod. It was created on February 13, 2015.
 
 Its current members are Kalman98, pianoman373, CircuitLord, PieCrafter314, parkermc, and angelgal246.
 
-TEAM's sister organization is Creeps Inc, consisting of nunyabiznis and blackout4488.
+TEAM's sister organization is Creeps Inc, consisting of nunyabiznis and blackout4488.  
+
+**What does it stand for?**
 
 It is currently unknown what TEAM stands for, but some ideas have been suggested.
 
