@@ -1,3 +1,5 @@
+Welcome to the TEAM Page!
+
 TEAM is the mod team that works on KalStuff and another undecided mod. It was created on February 13, 2015.
 
 Its current members are Kalman98, pianoman373, CircuitLord, PieCrafter314, parkermc, and angelgal246.
@@ -10,4 +12,6 @@ It is currently unknown what TEAM stands for, but some ideas have been suggested
 
 * PieCrafter314 is attempting to get the acronym "Teenagers Embarking on Adventures to Modify Minecraft" ratified. When mentioned to pianoman, he replied:
 
->Well, if you can get everyone to agree on that then we'll do it. But just like the minecraft potato chips, nobody will ever agree...
+* Kalman98 suggested the, "Take Everything Apart Modders", as TEAM takes apart code, and puts it back together better.
+
+>Well, if you can get everyone to agree on that then we'll do it. But just like the minecraft chips, nobody will ever agree...
