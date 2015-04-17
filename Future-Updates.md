@@ -2,7 +2,7 @@ Welcome to the Future Updates page! This page contains mentioned or planned feat
 ___
 Future Updates:
 
-* CircuitLord mentioned adding Snow Bricks. "If you are building an ice kingdom," He explains, "it would be useful to have another block at your disposal to build with."
+* CircuitLord mentioned adding Snow Bricks. "If you are building an ice kingdom," He explains, "it would be useful to have another block at your disposal to build with." He is working on this now.
 
 * PieCrafter suggested adding different types of coffee. This is being implemented now.
 
