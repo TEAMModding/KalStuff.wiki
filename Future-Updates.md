@@ -9,3 +9,5 @@ Future Updates:
 * Ideas for a block that would teleport you using ender powder has been mentioned, but there has been no coding of this block so far.
 
 * Pianoman suggested adding animal rugs. At the moment there is only one rug, the squid rug. It is unknown if they have decided to continue designing animal rugs.
+
+* In the textures of KalStuff, there is one texture called: "Mysterious Texture". It is unknown what this is for.
