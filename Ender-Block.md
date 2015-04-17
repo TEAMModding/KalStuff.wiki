@@ -14,6 +14,7 @@ Mentioned by CircuitLord to Kalman, the Ender Block has become a important block
 The Ender Block is crafted with nine ender pearls as shown below.  
 
 **Function:**  
+At the moment, the Ender Block has no use except compacting ender pearls. It is possible this block could be used in the creation of a teleporter.
 
 **Code:**  
 >
@@ -34,5 +35,6 @@ public class BlockEnder extends Block {
 	
 	
 >	
-}
- 
+}  
+
+**ScreenShots:**
