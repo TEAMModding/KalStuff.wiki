@@ -1,6 +1,6 @@
 TEAM is the mod team that works on KalStuff and another undecided mod. It was created on February 13, 2015.
 
-Its current members are Kalman98, pianoman373, CircuitLord, PieCrafter314, and angelgal246.
+Its current members are Kalman98, pianoman373, CircuitLord, PieCrafter314, parkermc, and angelgal246.
 
 TEAM's sister organization is Creeps Inc, consisting of nunyabiznis and blackout4488.
 
