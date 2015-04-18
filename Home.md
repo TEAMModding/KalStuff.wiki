@@ -4,20 +4,20 @@ feel free to add anything you want to any of the pages. -CircuitLord
 
 ___
 KalStuff Wiki Pages:
-* KalStuff History
-* KalStuff Contributors
-* KalStuff Additions
-* Future Updates
-* 
+* [KalStuff History](https://github.com/Kalman98/KalStuff/wiki/kalstuff-history)
+* [KalStuff Contributors](https://github.com/Kalman98/Kalstuff/wiki/kalstuff-contributors)
+* [KalStuff Additions](https://github.com/Kalman98/KalStuff/wiki/kalstuff-additions)
+* [Future Updates](https://github.com/Kalman98/Kalstuff/wiki/future-updates)
+* [TEAM](https://github.com/Kalman98/KalStuff/wiki/team)
  
 ___
-* Blaze Block
-* Bridge Block
-* Ender Block
-* Squid Mat
+* [Blaze Block](https://github.com/Kalman98/KalStuff/wiki/blaze-block)
+* [Bridge Block](https://github.com/Kalman98/KalStuff/wiki/bridge-block)
+* [Ender Block](https://github.com/Kalman98/KalStuff/wiki/ender-block)
+* [Squid Mat](https://github.com/Kalman98/KalStuff/wiki/squid-mat)
 
 ___
-* Mug
-* Tea
-* Coffee
-* Ender Powder
+* [Mug](https://github.com/Kalman98/KalStuff/wiki/mug)
+* [Tea](https://github.com/Kalman98/KalStuff/wiki/tea)
+* [Coffee](https://github.com/Kalman98/KalStuff/wiki/coffee)
+* [Ender Powder](https://github.com/Kalman98/KalStuff/wiki/ender-powder)
