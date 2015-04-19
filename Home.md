@@ -20,4 +20,4 @@ ___
 * [Mug](https://github.com/Kalman98/KalStuff/wiki/mug)
 * [Tea](https://github.com/Kalman98/KalStuff/wiki/tea)
 * [Coffee](https://github.com/Kalman98/KalStuff/wiki/coffee)
-* [Ender Powder](https://github.com/Kalman98/KalStuff/wiki/ender-powder)
+* [Crushed Ender](https://github.com/Kalman98/KalStuff/wiki/crushed-ender)
