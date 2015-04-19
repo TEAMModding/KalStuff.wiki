@@ -1,0 +1,1 @@
+Tea is a new drink item which, when consumed, refills x points of hunger, or x chicken leg of the hunger bar, as well as x saturation. It can be crafted with an empty mug and a block of leaves.
