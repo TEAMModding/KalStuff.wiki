@@ -1,0 +1,1 @@
+Back to [home](https://github.com/kalman98/kalstuff/wiki/home).
