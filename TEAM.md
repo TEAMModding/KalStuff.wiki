@@ -19,7 +19,7 @@ It is currently unknown what TEAM stands for, but some ideas have been suggested
 * nunyabiznis first suggested: Technical Engineering Atheist (We're not atheist) Men. This idea has been discarded due to what the letter "A" stands for.
 
 * PieCrafter314 is attempting to get the acronym "Teenagers Embarking on Adventures to Modify Minecraft" ratified. When mentioned to pianoman, he replied:
->Well, if you can get everyone to agree on that then we'll do it. But just like the minecraft chips, nobody will ever agree...  
+>Well, if you can get everyone to agree on that then we'll do it. But just like the minecraft potato chips, nobody will ever agree...  
 
 * Kalman98 suggested the, "Take Everything Apart Modders", as TEAM takes apart code, and puts it back together better.
 
