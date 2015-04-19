@@ -22,3 +22,5 @@ It is currently unknown what TEAM stands for, but some ideas have been suggested
 >Well, if you can get everyone to agree on that then we'll do it. But just like the minecraft chips, nobody will ever agree...  
 
 * Kalman98 suggested the, "Take Everything Apart Modders", as TEAM takes apart code, and puts it back together better.
+
+* Kalman98 also suggested using the acronym "TEAM K", but for some reason it never caught on.
