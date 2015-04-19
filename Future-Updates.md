@@ -15,3 +15,5 @@ Future Updates:
 * Pianoman hopes to make an ASM class transformer to change minecraft's code to make days longer.
 
 * CircuitLord thought about adding a carrot block. "Bunnies nearby would run and eat it." he supposes. Further information about the carrot block is unknown.
+
+* Kalman98 has indicated that he may add a new block that would be useful for farming. His exact words were, "Eggs."
