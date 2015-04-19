@@ -6,7 +6,7 @@ ___
 * Pictures  
 
 **About:**  
-TEAM is the mod team that works on KalStuff and another undecided mod. It was created on February 13, 2015.
+TEAM is the mod team that works on KalStuff and another undecided mod. It was created on February 13, 2015 (as far as we can remember).
 
 Its current members are Kalman98, pianoman373, CircuitLord, PieCrafter314, parkermc, and angelgal246.
 
