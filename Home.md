@@ -1,6 +1,6 @@
 Welcome to the KalStuff Wiki!
 Everything you would ever want to know about the KalStuff mod will be here. Members of TEAM,
-feel free to add anything you want to any of the pages. Please follow the guidelines. -CircuitLord
+feel free to add anything you want to any of the pages. Please follow the [guidelines](https://github.com/Kalman98/KalStuff/wiki/Guidlines). -CircuitLord
 
 ___
 KalStuff Wiki Pages:
