@@ -129,3 +129,4 @@ public class ItemEnderPowder extends Item {
 	    }  
 
 **Pictures:**
+![Crushed Ender](https://raw.githubusercontent.com/Kalman98/KalStuff/master/src/main/resources/assets/kalstuff/textures/items/itemEnderPowder.png)
