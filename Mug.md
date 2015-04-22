@@ -1,11 +1,11 @@
 Welcome to the mug page!
 ___
 
-*History
-*Recipe
-*Functions
-*Code
-*Screenshots
+* History
+* Recipe
+* Functions
+* Code
+* Screenshots
 
 **History:**
 A mug is an item in the KalStuff mod that can be used for drinking coffee or tea. There is also a golden version of the mug in development at the moment.
