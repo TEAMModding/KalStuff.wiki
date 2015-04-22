@@ -1,0 +1,5 @@
+* [Coffee](https://github.com/kalman98/kalstuff/wiki/coffee)
+* [Crushed Ender](https://github.com/kalman98/kalstuff/wiki/crushed-ender)
+* [Mug](https://github.com/kalman98/kalstuff/wiki/mug)
+* [Soups](https://github.com/kalman98/kalstuff/wiki/soups)
+* [Tea](https://github.com/kalman98/kalstuff/wiki/tea)
