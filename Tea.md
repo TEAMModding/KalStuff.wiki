@@ -1,4 +1,4 @@
-Welcome to the Tea page! This page has been updated because it didn't follow the [guidelines](https://github.com/Kalman98/KalStuff/wiki/Guidlines).
+Welcome to the Tea page! This page has been updated because it didn't follow the [guidelines](https://github.com/Kalman98/KalStuff/wiki/Guidelines).
 ___
 * History
 * Recipe
