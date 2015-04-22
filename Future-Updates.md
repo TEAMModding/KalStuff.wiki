@@ -18,4 +18,6 @@ Future Updates:
 
 * Kalman98 has indicated that he may add a new block that would be useful for farming. His exact words were, "Eggs."
 
-* CircuitLord thought about adding extra compacting of blocks. He has not mentioned much about this, but when asked about them, he replied: "Making blocks is the only thing I know how to do right now."
+* CircuitLord thought about adding extra compacting of blocks. He has not mentioned much about this, but when asked about them, he replied: "Making blocks is the only thing I know how to do right now."  
+
+* CircuitLord wants to add pizza. He says, "My little brother wants me to add pizza very badly. Why not?"
