@@ -11,12 +11,14 @@ KalStuff Wiki Pages:
 * [TEAM](https://github.com/Kalman98/KalStuff/wiki/team)
  
 ___
+* [Blocks] (https://github.com/kalman98/kalstuff/wiki/blocks)
 * [Blaze Block](https://github.com/Kalman98/KalStuff/wiki/blaze-block)
 * [Bridge Block](https://github.com/Kalman98/KalStuff/wiki/bridge-block)
 * [Ender Block](https://github.com/Kalman98/KalStuff/wiki/ender-block)
 * [Squid Mat](https://github.com/Kalman98/KalStuff/wiki/squid-mat)
 
 ___
+* [Items] (https://github.com/kalman98/kalstuff/wiki/items)
 * [Mug](https://github.com/Kalman98/KalStuff/wiki/mug)
 * [Tea](https://github.com/Kalman98/KalStuff/wiki/tea)
 * [Coffee](https://github.com/Kalman98/KalStuff/wiki/coffee)
