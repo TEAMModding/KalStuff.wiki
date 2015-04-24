@@ -10,7 +10,7 @@ Future Updates:
 
 * Pianoman suggested adding animal rugs. At the moment there is only one rug, the squid rug. It is unknown if they have decided to continue designing animal rugs.
 
-* In the textures of KalStuff, there is one texture called: "Mysterious Texture". It is unknown what this is for.
+* In the textures of KalStuff, there is one texture called: "Mysterious Texture". It is unknown what this is for. The Mysterious Texture has hacked into KalStuff and has been trying to delete itself from all the code it is in. KalStuff can only hope a solution will arise.
 
 * Pianoman hopes to make an ASM class transformer to change minecraft's code to make days longer.
 
@@ -19,5 +19,3 @@ Future Updates:
 * Kalman98 has indicated that he may add a new block that would be useful for farming. His exact words were, "Eggs."
 
 * CircuitLord thought about adding extra compacting of blocks. He has not mentioned much about this, but when asked about them, he replied: "Making blocks is the only thing I know how to do right now."  
-
-* CircuitLord wants to add pizza. He says, "My little brother wants me to add pizza very badly. Why not?"
