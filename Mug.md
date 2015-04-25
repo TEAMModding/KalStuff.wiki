@@ -11,7 +11,7 @@ ___
 A mug is an item in the KalStuff mod that can be used for drinking coffee or tea. There is also a golden version of the mug in development at the moment.
 
 **Recipe:**
-A mug is crafted with one clay ball and one flower pot.
 
+![Recipe](http://minecraftrecipedesigner.com/creations/119589.png)
 **Functions:**
 A mug can be used to brew and drink coffee or tea.
