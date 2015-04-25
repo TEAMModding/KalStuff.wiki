@@ -15,9 +15,9 @@ ___
 * History
 * Mechanics
 * Screenshots  
-Ect.  
+Etc.  
 
 **4:**  
-Introduce each section with bold and a semi-colon, then put the text under this:  
+Introduce each section with bold and a colon, then put the text under this:  
 **History:**  
-Made in 1987, the block ect.
+Made in 1987, the block etc.
