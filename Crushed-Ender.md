@@ -10,8 +10,7 @@ ___
 When the idea of a teleporter was suggested, it was mentioned that Crushed Ender could be used to power it. For every X amount of blocks you teleport, you have to use Y amount of Crushed Ender. It is unknown if this is going to be added or not.  
 
 **Recipe:**  
-Crushed Ender is a shapeless recipe, using one ender pearl and one flint as shown below.  
-//Recipe Pictures coming soon.  
+![Recipe](http://minecraftrecipedesigner.com/creations/119587.png)
 
 **Functions:**  
 Crushed Ender has a strange property of teleporting you to a random place nearby when thrown. Crushed Ender can be used to spawn endermites as you can with normal pearls. Crushed Ender has been suggested as a "fuel" for teleporters, but it is unknown if this will be implemented.  
