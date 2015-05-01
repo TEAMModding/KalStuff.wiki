@@ -5,13 +5,13 @@ Welcome to the Chicken Nest page!
 * [Mechanics](https://github.com/TEAMModding/KalStuff/wiki/chicken-nest#mechanics)
 
 ---
-##Description
+##Description:
 The chicken nest is a block added by KalStuff that allows for the easy breeding of chickens and farming eggs(in the most humane way possible).
 
 <a href="http://imgur.com/A4x41rK"><img src="http://i.imgur.com/A4x41rK.png" title="source: imgur.com" /></a>
 
 ---
-##Mechanics
+##Mechanics:
 
 The chicken nest is a small block that is the same size as a Vanilla [trapdoor](http://minecraft.gamepedia.com/Trapdoor). When right clicked it will show the player a GUI with the title "Chicken Nest" and one item slot. The chicken nest acts like a hopper in that it will pick up any and all items dropped on it. It can also output items into a hopper.
 
