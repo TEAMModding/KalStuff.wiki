@@ -5,13 +5,13 @@ Welcome to the Bridge Block page!
 * [Mechanics](https://github.com/TEAMModding/KalStuff/wiki/bridge-block#mechanics)
 
 ---
-##Description
+##Description:
 The bridge block is a block added by KalStuff that uses the power of crushed ender to teleport blocks.
 
 <a href="http://imgur.com/MpAdtUw"><img src="http://i.imgur.com/MpAdtUw.png" title="source: imgur.com" /></a>
 
 ---
-##Mechanics
+##Mechanics:
 
 The bridge block can be place facing any direction in a manner similar to Vanilla [pistons](http://minecraft.gamepedia.com/Piston). An ender-pearled colored dot marks which face is the front.
 
