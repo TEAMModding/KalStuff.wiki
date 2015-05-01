@@ -1,8 +1,8 @@
 Welcome to the Bridge Block page!
 
 ---
-* Description
-* Mechanics
+* [Description](https://github.com/TEAMModding/KalStuff/wiki/bridge-block#description)
+* [Mechanics](https://github.com/TEAMModding/KalStuff/wiki/bridge-block#mechanics)
 
 ---
 ##Description
