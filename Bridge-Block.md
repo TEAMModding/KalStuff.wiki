@@ -13,7 +13,7 @@ The bridge block is an item added by KalStuff that uses the power of crushed end
 ---
 ##Mechanics
 
-The bridge block can be place facing any direction in a manner similar to Vanila [pistons](http://minecraft.gamepedia.com/Piston). An ender-pearled colored dot marks which face is the front.
+The bridge block can be place facing any direction in a manner similar to Vanilla [pistons](http://minecraft.gamepedia.com/Piston). An ender-pearled colored dot marks which face is the front.
 
 When right clicked with a block, the bridge block will search for the nearest block in front of it that is either air or another bridge block, starting at the blocks adjacent to it. When it finds an air block, it will take the block the player was holding and place it at that location. This search has no length limits or additional costs, which means that, technically speaking, a player can place blocks from thousands of blocks away.
 
