@@ -6,7 +6,7 @@ Welcome to the Bridge Block page!
 
 ---
 ##Description
-The bridge block is an item added by KalStuff that uses the power of crushed ender to teleport blocks.
+The bridge block is a block added by KalStuff that uses the power of crushed ender to teleport blocks.
 
 <a href="http://imgur.com/MpAdtUw"><img src="http://i.imgur.com/MpAdtUw.png" title="source: imgur.com" /></a>
 
