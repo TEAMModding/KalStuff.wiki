@@ -15,7 +15,6 @@ ___
 * [Blaze Block](https://github.com/Kalman98/KalStuff/wiki/blaze-block)
 * [Bridge Block](https://github.com/Kalman98/KalStuff/wiki/bridge-block)
 * [Ender Block](https://github.com/Kalman98/KalStuff/wiki/ender-block)
-* [Squid Mat](https://github.com/Kalman98/KalStuff/wiki/squid-mat)
 * [Chicken Nest](https://github.com/TEAMModding/KalStuff/wiki/Chicken-Nest)
 
 ___
