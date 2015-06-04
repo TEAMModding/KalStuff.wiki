@@ -16,7 +16,7 @@ ___
 * [Bridge Block](https://github.com/Kalman98/KalStuff/wiki/bridge-block)
 * [Ender Block](https://github.com/Kalman98/KalStuff/wiki/ender-block)
 * [Squid Mat](https://github.com/Kalman98/KalStuff/wiki/squid-mat)
-
+* [Chicken Nest](https://github.com/TEAMModding/KalStuff/wiki/Chicken-Nest)
 ___
 * [Items] (https://github.com/kalman98/kalstuff/wiki/items)
 * [Mug](https://github.com/Kalman98/KalStuff/wiki/mug)
