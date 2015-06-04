@@ -1,4 +1,4 @@
-* [Coffee](https://github.com/kalman98/kalstuff/wiki/coffee)
+* [Mug of Coffee](https://github.com/kalman98/kalstuff/wiki/mug-of-coffee)
 * [Crushed Ender](https://github.com/kalman98/kalstuff/wiki/crushed-ender)
 * [Empty Mug](https://github.com/kalman98/kalstuff/wiki/mug)
 * [Soups](https://github.com/kalman98/kalstuff/wiki/soups)
