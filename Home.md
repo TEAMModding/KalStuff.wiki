@@ -21,5 +21,5 @@ ___
 * [Items] (https://github.com/kalman98/kalstuff/wiki/items)
 * [Empty Mug](https://github.com/Kalman98/KalStuff/wiki/empty-mug)
 * [Tea](https://github.com/Kalman98/KalStuff/wiki/tea)
-* [Coffee](https://github.com/Kalman98/KalStuff/wiki/coffee)
+* [Mug of Coffee](https://github.com/Kalman98/KalStuff/wiki/mug-of-coffee)
 * [Crushed Ender](https://github.com/Kalman98/KalStuff/wiki/crushed-ender)
