@@ -12,7 +12,7 @@ KalStuff Wiki Pages:
  
 ___
 * [Blocks] (https://github.com/kalman98/kalstuff/wiki/blocks)
-* [Blaze Block](https://github.com/Kalman98/KalStuff/wiki/blaze-block)
+* [Block of Blaze](https://github.com/Kalman98/KalStuff/wiki/block-of-blaze)
 * [Bridge Block](https://github.com/Kalman98/KalStuff/wiki/bridge-block)
 * [Ender Block](https://github.com/Kalman98/KalStuff/wiki/ender-block)
 * [Chicken Nest](https://github.com/TEAMModding/KalStuff/wiki/Chicken-Nest)
