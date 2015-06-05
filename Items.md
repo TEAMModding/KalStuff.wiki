@@ -2,4 +2,4 @@
 * [Crushed Ender](https://github.com/kalman98/kalstuff/wiki/crushed-ender)
 * [Empty Mug](https://github.com/kalman98/kalstuff/wiki/mug)
 * [Soups](https://github.com/kalman98/kalstuff/wiki/soups)
-* [Tea](https://github.com/kalman98/kalstuff/wiki/tea)
+* [Mug of Tea](https://github.com/kalman98/kalstuff/wiki/mug-of-tea)
