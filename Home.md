@@ -14,12 +14,12 @@ ___
 * [Blocks] (https://github.com/kalman98/kalstuff/wiki/blocks)
 * [Block of Blaze](https://github.com/Kalman98/KalStuff/wiki/block-of-blaze)
 * [Bridge Block](https://github.com/Kalman98/KalStuff/wiki/bridge-block)
-* [Ender Block](https://github.com/Kalman98/KalStuff/wiki/ender-block)
+* [Block of Ender](https://github.com/Kalman98/KalStuff/wiki/block-of-ender)
 * [Chicken Nest](https://github.com/TEAMModding/KalStuff/wiki/Chicken-Nest)
 
 ___
 * [Items] (https://github.com/kalman98/kalstuff/wiki/items)
 * [Empty Mug](https://github.com/Kalman98/KalStuff/wiki/empty-mug)
-* [Tea](https://github.com/Kalman98/KalStuff/wiki/tea)
+* [Mug of Tea](https://github.com/Kalman98/KalStuff/wiki/mug-of-tea)
 * [Mug of Coffee](https://github.com/Kalman98/KalStuff/wiki/mug-of-coffee)
 * [Crushed Ender](https://github.com/Kalman98/KalStuff/wiki/crushed-ender)
