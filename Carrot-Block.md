@@ -8,7 +8,7 @@ Welcome to the Carrot Block page!
 ##Description:
 The carrot block is a block added by KalStuff which is used for compacting carrots.
 
-<a href="http://imgur.com/1HC3VJ9"><img src="http://i.imgur.com/1HC3VJ9.png" title="Block of Blaze" /></a>
+<img src="http://i.imgur.com/YIIhkby.png" title="Carrot Block" /></a>
 
 ---
 ##Trivia:
