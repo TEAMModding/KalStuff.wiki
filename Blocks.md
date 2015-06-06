@@ -5,3 +5,4 @@
 * [Block of Ender](https://github.com/kalman98/kalstuff/wiki/block-of-ender)
 * [Bridge Block](https://github.com/kalman98/kalstuff/wiki/bridge-block)
 * [Chicken Nest](https://github.com/kalman98/kalstuff/wiki/chicken-nest)
+* [Trash Can](https://github.com/kalman98/kalstuff/wiki/trash-can)
