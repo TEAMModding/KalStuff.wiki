@@ -4,3 +4,6 @@
 * [Mug of Tea](https://github.com/kalman98/kalstuff/wiki/mug-of-tea)
 * [Golden Mug](https://github.com/kalman98/kalstuff/wiki/golden-mug)
 * [Jewel Soup](https://github.com/kalman98/kalstuff/wiki/jewel-soup)
+* [Chocolate Capped Bacon Wand](https://github.com/kalman98/kalstuff/wiki/chocolate-capped-bacon-wand)
+* [Chocolate Cap](https://github.com/kalman98/kalstuff/wiki/chocolate-cap)
+* [Bacon Wand Core](https://github.com/kalman98/kalstuff/wiki/bacon-wand-core)
