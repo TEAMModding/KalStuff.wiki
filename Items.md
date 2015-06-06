@@ -7,3 +7,4 @@
 * [Chocolate Capped Bacon Wand](https://github.com/kalman98/kalstuff/wiki/chocolate-capped-bacon-wand)
 * [Chocolate Cap](https://github.com/kalman98/kalstuff/wiki/chocolate-cap)
 * [Bacon Wand Core](https://github.com/kalman98/kalstuff/wiki/bacon-wand-core)
+* [Infused Bacon Wand Core](https://github.com/kalman98/kalstuff/wiki/infused-bacon-wand-core)
