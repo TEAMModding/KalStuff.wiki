@@ -8,7 +8,7 @@ Welcome to the Empty Mug page!
 ##Description:
 The empty mug is an item added by KalStuff that is used for crafting several other items.
 
-<a href="http://imgur.com/EWZFBKQ"><img src="http://i.imgur.com/EWZFBKQ.png" title="Empty Mug"/></a>
+<img src="http://i.imgur.com/EWZFBKQ.png" title="Empty Mug"/></a>
 
 ---
 ##Usage
