@@ -14,6 +14,6 @@ Haste I
 Resistance I
 Strength I
 
-It is crafted with a [golden mug](https://github.com/TEAMModding/KalStuff/wiki/golden-mug) and a diamond.
+It is crafted with a [golden mug](https://github.com/TEAMModding/KalStuff/wiki/golden-mug) and a [diamond](minecraft.gamepedia.com/diamond).
 
 <img src="http://i.imgur.com/p4P3N3V.png" title="Jewel Soup" /></a>
