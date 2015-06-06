@@ -13,4 +13,4 @@ The apple block is a block added by KalStuff which is used for compacting apples
 ---
 ##Trivia:
 * There are currently only two other food compaction blocks in the mod: the [carrot block](https://github.com/TEAMModding/KalStuff/wiki/carrot-block) and the [potato block](https://github.com/TEAMModding/KalStuff/wiki/potato-block).
-* The recipe returns four apple blocks when crafted, so the apple blocks can not actually be crafted back into apples.
+* The recipe returns four apple blocks when crafted, so the blocks can not actually be crafted back into apples.
