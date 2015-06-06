@@ -16,11 +16,11 @@ The empty mug is used to craft the following:
 
 [Mug of Coffee](https://github.com/TEAMModding/KalStuff/wiki/mug-of-coffee)
 
-<a href="http://imgur.com/EmI4r9T"><img src="http://i.imgur.com/EmI4r9T.png" title="Mug of Coffee" /></a>
+<a href="https://github.com/TEAMModding/KalStuff/wiki/mug-of-coffee"><img src="http://i.imgur.com/EmI4r9T.png" title="Mug of Coffee" /></a>
 
 
 
 [Mug of Tea](https://github.com/TEAMModding/KalStuff/wiki/mug-of-tea)
 
 
-<a href="http://imgur.com/5iLpR8Q"><img src="http://i.imgur.com/5iLpR8Q.png" title="Mug of Tea" /></a>
+<a href="https://github.com/TEAMModding/KalStuff/wiki/mug-of-tea"><img src="http://i.imgur.com/5iLpR8Q.png" title="Mug of Tea" /></a>
