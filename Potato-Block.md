@@ -12,5 +12,5 @@ The potato block is a block added by KalStuff which is used for compacting potat
 
 ---
 ##Trivia:
-* There are currently only two other food compaction blocks in the mod: the [carrot block](https://github.com/TEAMModding/KalStuff/wiki/carrot-block) and the [carrot block](https://github.com/TEAMModding/KalStuff/wiki/carrot-block).
+* There are currently only two other food compaction blocks in the mod: the [carrot block](https://github.com/TEAMModding/KalStuff/wiki/carrot-block) and the [apple block](https://github.com/TEAMModding/KalStuff/wiki/apple-block).
 * The recipe returns four potato blocks when crafted, so the blocks can not actually be crafted back into potatos.
