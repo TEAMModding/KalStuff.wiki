@@ -6,7 +6,7 @@ Welcome to the Grape Vine page!
 
 ---
 ##Description:
-The Grape Vine is a crop added by KalStuff and grows grapes which can be eaten by the player.
+The Grape Vine is a crop added by KalStuff which grows grapes that can be eaten by the player.
 
 ---
 ##Mechanics:
