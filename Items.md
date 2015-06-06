@@ -3,3 +3,4 @@
 * [Empty Mug](https://github.com/kalman98/kalstuff/wiki/empty-mug)
 * [Mug of Tea](https://github.com/kalman98/kalstuff/wiki/mug-of-tea)
 * [Golden Mug](https://github.com/kalman98/kalstuff/wiki/golden-mug)
+* [Jewel Soup](https://github.com/kalman98/kalstuff/wiki/jewel-soup)
