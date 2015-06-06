@@ -21,3 +21,6 @@ The empty mug is used to craft the following:
 
 
 [Mug of Tea](https://github.com/TEAMModding/KalStuff/wiki/mug-of-tea)
+
+
+<a href="http://imgur.com/5iLpR8Q"><img src="http://i.imgur.com/5iLpR8Q.png" title="Mug of Tea" /></a>
