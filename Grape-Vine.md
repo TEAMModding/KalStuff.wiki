@@ -3,11 +3,20 @@ Welcome to the Grape Vine page!
 ---
 * [Description](https://github.com/TEAMModding/KalStuff/wiki/grape-vine#description)
 * [Mechanics](https://github.com/TEAMModding/KalStuff/wiki/grape-vine#mechanics)
+* [Grape Seeds](https://github.com/TEAMModding/KalStuff/wiki/grape-vine#grape-seeds)
 
 
 ---
 ##Description:
 The Grape Vine is a crop added by KalStuff which grows [grapes](https://github.com/TEAMModding/KalStuff/wiki/Grapes) that can be eaten by the player. It can be planted with [grape seeds](https://github.com/TEAMModding/KalStuff/wiki/Grape-Seeds).
+
+
+---
+#####Grape Seeds
+Grape vines are grown from grape seeds, which are crafted from grapes.
+
+<img src="http://i.imgur.com/Mn1OXNE.png" title="Grapes Seeds" /></a>
+
 
 ---
 ##Mechanics:
@@ -19,10 +28,3 @@ Grape Vines can be grown from [grape seeds](https://github.com/TEAMModding/KalSt
 ##Trivia
 
 * In versions 1.5.1 beta and lower, there is a bug where the grape vine will drop 3-5 grapes when broken only if it has not grown at all.
-
-
----
-#####Grape Seeds
-Grape vines are grown from grape seeds, which are crafted from grapes.
-
-<img src="http://i.imgur.com/Mn1OXNE.png" title="Grapes Seeds" /></a>
