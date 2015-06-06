@@ -6,7 +6,7 @@ Welcome to the Wild Grape Vine page!
 
 ---
 ##Description:
-The wild grape vine is a block added by KalStuff and is the only way of obtaining [grapes](https://github.com/TEAMModding/KalStuff/wiki/Grapes) to grow [grape vines](https://github.com/TEAMModding/KalStuff/wiki/Grape-Vine).
+The wild grape vine is a plant added by KalStuff and is the only way of obtaining [grapes](https://github.com/TEAMModding/KalStuff/wiki/Grapes) to grow [grape vines](https://github.com/TEAMModding/KalStuff/wiki/Grape-Vine).
 
 ---
 ##Mechanics:
