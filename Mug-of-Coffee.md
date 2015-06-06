@@ -10,7 +10,7 @@ Coffee is a new drink item which, when consumed, refills two points of hunger, o
 <img src="http://i.imgur.com/EmI4r9T.png" title="Mug of Coffee" /></a>
 
 
-###Mug of Coffee with Milk
+####Mug of Coffee with Milk
 Milk can be added to the coffee to make a Mug of Coffee with Milk, which, because of the milk, will not give the player Speed.
 
 <img src="http://i.imgur.com/I0ZQwDs.png" title="Mug of Coffee with Milk" /></a>
