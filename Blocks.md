@@ -1,4 +1,6 @@
 * [Block of Blaze](https://github.com/kalman98/kalstuff/wiki/block-of-blaze)
 * [Carrot Block](https://github.com/kalman98/kalstuff/wiki/carrot-block)
+* [Apple Block](https://github.com/kalman98/kalstuff/wiki/apple-block)
+* [Potato Block](https://github.com/kalman98/kalstuff/wiki/potato-block)
 * [Block of Ender](https://github.com/kalman98/kalstuff/wiki/block-of-ender)
 * [Bridge Block](https://github.com/kalman98/kalstuff/wiki/bridge-block)
