@@ -4,7 +4,6 @@ feel free to add anything you want to any of the pages. Please follow the [guide
 
 ___
 ##Information
-KalStuff Wiki Pages:
 * [KalStuff History](https://github.com/Kalman98/KalStuff/wiki/kalstuff-history)
 * [Future Updates](https://github.com/Kalman98/Kalstuff/wiki/future-updates)
 * [Who are TEAM?](https://github.com/Kalman98/KalStuff/wiki/team)
