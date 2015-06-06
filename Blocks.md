@@ -6,3 +6,5 @@
 * [Bridge Block](https://github.com/kalman98/kalstuff/wiki/bridge-block)
 * [Chicken Nest](https://github.com/kalman98/kalstuff/wiki/chicken-nest)
 * [Trash Can](https://github.com/kalman98/kalstuff/wiki/trash-can)
+* [Wild Grape Vine](https://github.com/kalman98/kalstuff/wiki/wild-grape-vine)
+* [Grape Vine](https://github.com/kalman98/kalstuff/wiki/grape-vine)
