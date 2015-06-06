@@ -1,4 +1,5 @@
 Welcome to the guidelines page! This page will show you what format to put pages in.
+(for examples of how to make a wiki page, check out the [Bridge Block](https://github.com/TEAMModding/KalStuff/wiki/bridge-block) and [Empty Mug](https://github.com/TEAMModding/KalStuff/wiki/empty-mug) pages)
 ___
 * 1.
 * 2.
