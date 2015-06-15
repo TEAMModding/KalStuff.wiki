@@ -10,3 +10,4 @@
 * [Infused Bacon Wand Core](https://github.com/kalman98/kalstuff/wiki/infused-bacon-wand-core)
 * [Grapes](https://github.com/kalman98/kalstuff/wiki/grapes)
 * [Walking Stick](https://github.com/kalman98/kalstuff/wiki/walking-stick)
+* [Soda](https://github.com/kalman98/kalstuff/wiki/soda)
