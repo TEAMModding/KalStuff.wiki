@@ -6,7 +6,7 @@ Welcome to the Chocolate Capped Bacon Wand page!
 
 ---
 ##Description:
-Take a piece of crispy bacon. Imbue it with the mystical powers of coffee through magical infusion. Add two caps made of the purest chocolate. And you have a snack that NO one can turn down.
+Take a piece of crispy bacon. Imbue it with the magic powers of coffee through mystical infusion. Add two caps made of the purest chocolate. And you have a snack that NO one can turn down.
 
 <img src="http://i.imgur.com/RqcL8ju.png" title="Chocolate Capped Bacon Wand" /></a>
 
