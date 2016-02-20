@@ -6,4 +6,4 @@ Welcome to the Moon Flower page!
 
 ---
 ##Description:
-The moon flower is a plant added by KalStuff that is extremely common and remains closed during the day, opening up at night. Whether day or night, the flower always emits a light level of 12.
+The moon flower is a plant added by KalStuff that is extremely common and remains closed during the day, opening up at night. The flower only reflects moonlight when it is open, and emits a light level related to the moon's current phase.
