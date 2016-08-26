@@ -5,13 +5,13 @@ Welcome to the Golden Mug page!
 * [Usage](https://github.com/TEAMModding/KalStuff/wiki/golden-mug#usage)
 
 ---
-##Description:
+## Description:
 The golden mug is an item added by KalStuff that is used for crafting Jewel Soup. It's counterpart, the [empty mug](https://github.com/TEAMModding/KalStuff/wiki/Empty-Mug), is used to craft less expensive drinks.
 
 <img src="http://i.imgur.com/uMRsObA.png" title="Golden Mug" /></a>
 
 ---
-##Usage
+## Usage
 The golden mug is used to craft the following:
 
 [Jewel Soup](https://github.com/TEAMModding/KalStuff/wiki/jewel-soup)

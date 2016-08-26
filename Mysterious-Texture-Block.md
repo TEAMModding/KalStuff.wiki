@@ -20,4 +20,4 @@ It is unclear at the moment what the Mysterious Block is used for.
 
 **Pictures:**
 
-![Mysterious Texture](https://raw.githubusercontent.com/Kalman98/KalStuff/master/src/main/resources/assets/kalstuff/textures/blocks/MysteriousTexture.png)
+![Mysterious Texture](https://github.com/TEAMModding/KalStuff/blob/391ec0e7536d4f97cc3639ebe430081f85b0dc2f/src/main/resources/assets/kalstuff/textures/blocks/MysteriousTexture.png?raw=true)

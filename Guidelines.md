@@ -20,5 +20,6 @@ Etc.
 
 **4:**  
 Introduce each section with bold and a colon, then put the text under this:  
+
 **History:**  
 Made in 1987, the block etc.

@@ -1,4 +1,4 @@
-Welcome to the Tea page! This page has been updated because it didn't follow the [guidelines](https://github.com/Kalman98/KalStuff/wiki/Guidelines).
+Welcome to the Tea page!
 ___
 * History
 * Recipe
@@ -7,7 +7,7 @@ ___
 * Screenshots  
 
 **History:**  
-The idea of tea came when the idea of [coffee](https://github.com/Kalman98/KalStuff/wiki/Coffee) was implemented.  
+The idea of tea was given by TEAM artist Angelgal246.  
 
 **Recipe:**  
 Tea is crafted with a [mug](https://github.com/Kalman98/KalStuff/wiki/Mug) and a leaf block as shown in the picture below:  

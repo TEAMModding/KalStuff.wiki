@@ -16,8 +16,6 @@ TEAM's sister organization is Creeps Inc, consisting of nunyabiznis and blackout
 
 It is currently unknown what TEAM stands for, but some ideas have been suggested.
 
-* nunyabiznis first suggested: Technical Engineering Atheist (We're not atheist) Men. This idea has been discarded due to what the letter "A" stands for.
-
 * PieCrafter314 is attempting to get the acronym "Teenagers Embarking on Adventures to Modify Minecraft" ratified. When mentioned to pianoman, he replied:
 >Well, if you can get everyone to agree on that then we'll do it. But just like the minecraft chips, nobody will ever agree...  
 

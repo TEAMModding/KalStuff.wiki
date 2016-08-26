@@ -5,13 +5,13 @@ Welcome to the Empty Mug page!
 * [Usage](https://github.com/TEAMModding/KalStuff/wiki/empty-mug#usage)
 
 ---
-##Description:
-The empty mug is an item added by KalStuff that is used for crafting several other items, all of which are drinks. It's counterpart, the [golden mug](https://github.com/TEAMModding/KalStuff/wiki/Golden-Mug), is used to craft [jewel soup](https://github.com/TEAMModding/KalStuff/wiki/jewel-soup).
+## Description:
+The empty mug is an item added by KalStuff that is used for crafting several other items, all of which are drinks. Its counterpart, the [golden mug](https://github.com/TEAMModding/KalStuff/wiki/Golden-Mug), is used to craft [jewel soup](https://github.com/TEAMModding/KalStuff/wiki/jewel-soup).
 
 <img src="http://i.imgur.com/EWZFBKQ.png" title="Empty Mug"/></a>
 
 ---
-##Usage
+## Usage
 The empty mug is used to craft the following:
 
 [Mug of Coffee](https://github.com/TEAMModding/KalStuff/wiki/mug-of-coffee)

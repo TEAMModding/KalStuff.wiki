@@ -1,1 +1,1 @@
-Back to [home](https://github.com/kalman98/kalstuff/wiki/home).
+Back to [home](https://github.com/kalman98/kalstuff/wiki/home). <a href="https://github.com/TEAMModding/KalStuff/wiki/mysterious-texture-block"><img src="https://github.com/TEAMModding/KalStuff/blob/391ec0e7536d4f97cc3639ebe430081f85b0dc2f/src/main/resources/assets/kalstuff/textures/blocks/MysteriousTexture.png?raw=true" title="What is that?">
